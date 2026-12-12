@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="42" viewBox="0 0 144 42" role="img" aria-label="LinkedIn profile">
+  <defs>
+    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1224"/>
+      <stop offset="100%" stop-color="#131936"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="pClip">
+      <rect x="1" y="1" width="142" height="40" rx="9"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#pClip)">
+    <rect width="144" height="42" fill="url(#pBg)"/>
+    
+  </g>
+  <rect x="1" y="1" width="142" height="40" rx="9" fill="none" stroke="#2b4268" stroke-width="1.2"/>
+  <rect x="1" y="1" width="3.5" height="40" rx="2" fill="#38bdf8" clip-path="url(#pClip)"/>
+  <g transform="translate(15, 11)"><rect x="1" y="1" width="18" height="18" rx="3.5" fill="none" stroke="#38bdf8" stroke-width="1.7"/><circle cx="6.2" cy="6.4" r="1.2" fill="#38bdf8"/><path d="M 6.2 9 V 14.5 M 10 14.5 V 9 M 10 11.2 C 10 9.4 14 9.2 14 11.4 V 14.5" fill="none" stroke="#38bdf8" stroke-width="1.7" stroke-linecap="round"/></g>
+  <text x="44" y="25.5" fill="#e2e8f0" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="500">LinkedIn</text>
+    <circle cx="128" cy="21" r="2.8" fill="#38bdf8" opacity="0.85"/>
+</svg>

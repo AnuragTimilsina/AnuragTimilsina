@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="188" height="42" viewBox="0 0 188 42" role="img" aria-label="Google Scholar profile">
+  <defs>
+    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1224"/>
+      <stop offset="100%" stop-color="#131936"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="pClip">
+      <rect x="1" y="1" width="186" height="40" rx="9"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#pClip)">
+    <rect width="188" height="42" fill="url(#pBg)"/>
+    
+  </g>
+  <rect x="1" y="1" width="186" height="40" rx="9" fill="none" stroke="#2b4268" stroke-width="1.2"/>
+  <rect x="1" y="1" width="3.5" height="40" rx="2" fill="#a78bfa" clip-path="url(#pClip)"/>
+  <g transform="translate(15, 11)"><path d="M 10 2.5 L 19 7.2 L 10 12 L 1 7.2 Z" fill="none" stroke="#a78bfa" stroke-width="1.7" stroke-linejoin="round"/><path d="M 4.5 9.5 V 14.2 C 4.5 16 7 17.3 10 17.3 C 13 17.3 15.5 16 15.5 14.2 V 9.5" fill="none" stroke="#a78bfa" stroke-width="1.7" stroke-linecap="round"/></g>
+  <text x="44" y="25.5" fill="#e2e8f0" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="500">Google Scholar</text>
+    <circle cx="172" cy="21" r="2.8" fill="#a78bfa" opacity="0.85"/>
+</svg>

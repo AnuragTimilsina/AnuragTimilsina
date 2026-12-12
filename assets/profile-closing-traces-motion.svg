@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="42" viewBox="0 0 960 42" role="img" aria-hidden="true">
+  <defs>
+    <filter id="stGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.1" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path d="M 10 16 H 380 L 402 32 H 558 L 580 16 H 950" fill="none" stroke="#1b3052" stroke-width="1.35" stroke-linecap="round"/><path d="M 10 16 H 380 L 402 32 H 558 L 580 16 H 950" fill="none" stroke="#5ee7ff" stroke-width="2" stroke-dasharray="54 960" filter="url(#stGlow)">
+    <animate attributeName="stroke-dashoffset" from="1014" to="0" dur="4.4s" begin="0.0s" repeatCount="indefinite"/>
+  </path><circle r="2.7" fill="#5ee7ff" filter="url(#stGlow)">
+    <animateMotion dur="4.4s" begin="0.0s" repeatCount="indefinite" path="M 10 16 H 380 L 402 32 H 558 L 580 16 H 950"/>
+  </circle><path d="M 950 28 H 620 L 602 12 H 358 L 340 28 H 10" fill="none" stroke="#1b3052" stroke-width="1.35" stroke-linecap="round"/><path d="M 950 28 H 620 L 602 12 H 358 L 340 28 H 10" fill="none" stroke="#a78bfa" stroke-width="2" stroke-dasharray="54 960" filter="url(#stGlow)">
+    <animate attributeName="stroke-dashoffset" from="1014" to="0" dur="4.8s" begin="1.5s" repeatCount="indefinite"/>
+  </path><circle r="2.7" fill="#a78bfa" filter="url(#stGlow)">
+    <animateMotion dur="4.8s" begin="1.5s" repeatCount="indefinite" path="M 950 28 H 620 L 602 12 H 358 L 340 28 H 10"/>
+  </circle><rect x="399" y="29" width="6" height="6" rx="1.2" fill="#5ee7ff">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" repeatCount="indefinite"/>
+  </rect><rect x="555" y="29" width="6" height="6" rx="1.2" fill="#a78bfa">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" repeatCount="indefinite"/>
+  </rect><rect x="477" y="19" width="6" height="6" rx="1.2" fill="#7dd3fc">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.6s" repeatCount="indefinite"/>
+  </rect>
+</svg>

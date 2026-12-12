@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="310" viewBox="0 0 440 310" role="img" aria-label="M.Sc. Computer Science Student — AI Researcher and Software Engineer. Focus: Computer Vision and Medical AI, Real-Time Voice and LLM Systems, 3D Vision and Visual Computing, High-Performance C++ Systems.">
+  <defs>
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090f1d"/>
+      <stop offset="65%" stop-color="#0d1428"/>
+      <stop offset="100%" stop-color="#141432"/>
+    </linearGradient>
+    <linearGradient id="fBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#294066"/>
+      <stop offset="100%" stop-color="#453c7c"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="438" height="308" rx="14" fill="url(#fBg)" stroke="url(#fBorder)" stroke-width="1.3"/>
+  <rect x="28" y="26" width="11" height="11" rx="2" fill="#5ee7ff"/>
+  <rect x="46" y="26" width="6" height="6" rx="1.2" fill="#7dd3fc" opacity="0.8"/>
+  <text x="28" y="72" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="23.5" font-weight="700" letter-spacing="-0.4">M.Sc. Computer Science</text>
+  <text x="28" y="98" fill="#94a3b8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="500">AI Researcher &amp; Software Engineer</text>
+  <line x1="28" y1="118" x2="412" y2="118" stroke="#1e3152" stroke-width="1"/>
+  <rect x="28" y="117" width="64" height="2" rx="1" fill="#5ee7ff"/>
+    <circle cx="32" cy="143" r="2.5" fill="#7dd3fc"/>
+  <text x="46" y="148" fill="#dbeafe" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13.5">Computer Vision &amp; Medical AI</text>  <circle cx="32" cy="171" r="2.5" fill="#c4b5fd"/>
+  <text x="46" y="176" fill="#dbeafe" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13.5">Real-Time Voice &amp; LLM Systems</text>  <circle cx="32" cy="199" r="2.5" fill="#7dd3fc"/>
+  <text x="46" y="204" fill="#dbeafe" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13.5">3D Vision &amp; Visual Computing</text>  <circle cx="32" cy="227" r="2.5" fill="#c4b5fd"/>
+  <text x="46" y="232" fill="#dbeafe" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13.5">High-Performance C++ Systems</text>
+  <line x1="28" y1="264" x2="412" y2="264" stroke="#1e3152" stroke-width="1"/>
+  <rect x="332" y="263" width="80" height="2" rx="1" fill="#5ee7ff"/>
+  <rect x="28" y="280" width="7" height="7" rx="1.5" fill="#475569"/>
+  <rect x="42" y="280" width="7" height="7" rx="1.5" fill="#475569"/>
+  <rect x="56" y="280" width="7" height="7" rx="1.5" fill="#475569"/>
+  <rect x="401" y="280" width="11" height="11" rx="2" fill="#a78bfa"/>
+</svg>

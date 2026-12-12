@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="294" height="42" viewBox="0 0 294 42" role="img" aria-label="Email anuragtimilsina57@gmail.com">
+  <defs>
+    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1224"/>
+      <stop offset="100%" stop-color="#131936"/>
+    </linearGradient>
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#5ee7ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#5ee7ff" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#5ee7ff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="pClip">
+      <rect x="1" y="1" width="292" height="40" rx="9"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#pClip)">
+    <rect width="294" height="42" fill="url(#pBg)"/>
+      <rect x="-80" y="0" width="70" height="42" fill="url(#shimmer)" transform="skewX(-20)">
+    <animate attributeName="x" values="-90;374;374" keyTimes="0;0.38;1" dur="4.8s" repeatCount="indefinite"/>
+  </rect>
+  </g>
+  <rect x="1" y="1" width="292" height="40" rx="9" fill="none" stroke="#2b4268" stroke-width="1.2"/>
+  <rect x="1" y="1" width="3.5" height="40" rx="2" fill="#5ee7ff" clip-path="url(#pClip)"/>
+  <g transform="translate(15, 11)"><rect x="1" y="3" width="18" height="14" rx="2.5" fill="none" stroke="#5ee7ff" stroke-width="1.7"/><path d="M 2.5 5 L 10 11 L 17.5 5" fill="none" stroke="#5ee7ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="44" y="25.5" fill="#e2e8f0" font-family="'JetBrains Mono', 'SFMono-Regular', Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="500">anuragtimilsina57@gmail.com</text>
+    <circle cx="278" cy="21" r="2.8" fill="#5ee7ff">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="36" viewBox="0 0 960 36" role="img" aria-hidden="true">
+  <defs>
+    <filter id="dGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path d="M 10 18 H 390 L 404 10 H 452" fill="none" stroke="#1e3559" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M 950 18 H 570 L 556 26 H 508" fill="none" stroke="#2c2d5c" stroke-width="1.4" stroke-linecap="round"/>
+  <line x1="10" y1="18" x2="950" y2="18" stroke="#15243e" stroke-width="1"/>
+  <circle cx="452" cy="10" r="2.6" fill="#5ee7ff"/>
+  <circle cx="508" cy="26" r="2.6" fill="#a78bfa"/>
+  
+  <path d="M 10 18 H 390 L 404 10 H 452" fill="none" stroke="#5ee7ff" stroke-width="2" stroke-dasharray="42 460" filter="url(#dGlow)">
+    <animate attributeName="stroke-dashoffset" from="502" to="0" dur="3.4s" repeatCount="indefinite"/>
+  </path>
+  <path d="M 950 18 H 570 L 556 26 H 508" fill="none" stroke="#a78bfa" stroke-width="2" stroke-dasharray="42 460" filter="url(#dGlow)">
+    <animate attributeName="stroke-dashoffset" from="502" to="0" dur="3.4s" begin="0.8s" repeatCount="indefinite"/>
+  </path>
+  <rect x="474" y="12" width="12" height="12" rx="2" fill="#5ee7ff" transform="rotate(45 480 18)" filter="url(#dGlow)">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="2.4s" repeatCount="indefinite"/>
+  </rect>
+</svg>
