@@ -66,7 +66,8 @@ My work spans **computer vision, 3D/medical imaging, real-time LLM & voice syste
   <img src="assets/tech/tensorflow.svg" width="60" height="60" title="TensorFlow" alt="TensorFlow">&ensp;
   <img src="assets/tech/opencv.svg" width="60" height="60" title="OpenCV" alt="OpenCV">&ensp;
   <img src="assets/tech/huggingface.svg" width="60" height="60" title="HuggingFace" alt="HuggingFace">&ensp;
-  <img src="assets/tech/langchain.svg" width="60" height="60" title="LangChain / LangGraph" alt="LangChain / LangGraph">&ensp;
+  <img src="assets/tech/langchain.svg" width="60" height="60" title="LangChain" alt="LangChain">&ensp;
+  <img src="assets/tech/langgraph.svg" width="60" height="60" title="LangGraph" alt="LangGraph">&ensp;
   <img src="assets/tech/numpy.svg" width="60" height="60" title="NumPy / SciPy" alt="NumPy / SciPy">
 </p>
 
@@ -79,6 +80,8 @@ My work spans **computer vision, 3D/medical imaging, real-time LLM & voice syste
 
 <p>
   <img src="assets/tech/fastapi.svg" width="60" height="60" title="FastAPI" alt="FastAPI">&ensp;
+  <img src="assets/tech/django.svg" width="60" height="60" title="Django" alt="Django">&ensp;
+  <img src="assets/tech/flask.svg" width="60" height="60" title="Flask" alt="Flask">&ensp;
   <img src="assets/tech/react.svg" width="60" height="60" title="React" alt="React">&ensp;
   <img src="assets/tech/docker.svg" width="60" height="60" title="Docker" alt="Docker">&ensp;
   <img src="assets/tech/redis.svg" width="60" height="60" title="Redis" alt="Redis">&ensp;
